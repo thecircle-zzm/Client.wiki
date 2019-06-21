@@ -1,0 +1,16 @@
+In this section we will discuss the most frequently asked questions. This page will be updated over time.
+### I have to insert my private key while logging in, where is my key stored?
+Your key will never leave your computer, this application stores your key in the browser. It uses something called SessionStorage, which saves anything you want locally and will be destroyed after you close the browser tab. So the private key won't be send over the internet to our server. We use this key only to sign our data.
+
+### What if i use an invalid key?
+With every request we have to sent our server, we will send a signature. This signature will be validated by de server before you will receive ANY data. When a key is invalid, the server will send an error our way. When this error is received we will destroy the key which is stored in the SessionStorage and send you straight back to the loginpage. 
+
+### What is used to chat between this application and the phone application?
+
+### What framework are you using and why?
+
+### Is the application scalable?
+
+### Are we sending data to prevent the server from being stateless?
+
+### Are there any improvements for the application?
