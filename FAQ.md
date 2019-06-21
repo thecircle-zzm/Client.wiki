@@ -14,3 +14,4 @@ With every request we have to sent our server, we will send a signature. This si
 ### Are we sending data to prevent the server from being stateless?
 
 ### Are there any improvements for the application?
+* Videoplayer: We are currently using FLV.js, unfortunately this videoplayer is very hard to maintain and improving will cause a lot of problems. A new videoplayer must be created which will give us the possibility to create a buffer to the stream. This will hopefully improve the quality and the latency of the stream.
