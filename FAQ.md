@@ -6,7 +6,7 @@ Your key will never leave your computer, this application stores your key in the
 With every request we have to sent our server, we will send a signature. This signature will be validated by de server before you will receive ANY data. When a key is invalid, the server will send an error our way. When this error is received we will destroy the key which is stored in the SessionStorage and send you straight back to the loginpage. 
 
 ### What is used to chat between this application and the phone application?
-This application sends chat messages to the back-end, which sends the messages back to each person in the chat using Socket.io. If this application recieves a chat, it automatically scrolls to the bottom of the chat window, to show the user the new chat message.
+This application sends chat messages to the back-end by emitting a certain event, which sends the messages back to each person in the chat using Socket.io. If this application recieves a chat by listening to a certain event recieved by the server, it automatically scrolls to the bottom of the chat window, to show the user the new chat message.
 
 ### What framework are you using and why?
 For this project we are using Angular. In comparison with Vue and React the library is the biggest of the three, but still small in comparison with a regular web page. 
