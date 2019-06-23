@@ -13,10 +13,8 @@ For this project we are using Angular. In comparison with Vue and React the libr
 Where Vue and React implement the UI into the component, Angular keeps the UI and component seperated. It is not necesserily a bad decision, it is just a personal preference in our team to keep the UI and component seperated from each other. 
 Where our team has more experience with Angular in comparison with Vue and React the decision was easily made. 
 
-### Is the application scalable?
-
 ### Are we sending data to prevent the server from being stateless?
-
+No, we are not sending information like MAC-adresses or IP's to the API server. All the data we sent to the database is mostly for single use only and won't be saved in a database.
 
 ### Are there any improvements for the application?
 * Videoplayer: We are currently using FLV.js, unfortunately this videoplayer is very hard to maintain and improving will cause a lot of problems. A new videoplayer must be created which will give us the possibility to create a buffer to the stream. This will hopefully improve the quality and the latency of the stream.
